@@ -1,24 +1,19 @@
-<div align="center">
+ <div align="center">
 
-<!-- HEADER BANNER using shields/capsule render -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Krishna%20Kumar%20Jha&fontSize=52&fontColor=e0d7ff&fontAlignY=38&desc=Software%20Developer%20%7C%20Full-Stack%20%7C%20AI%2FML%20%7C%20Cloud&descColor=a89dcc&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090f,45:302b63,100:6d5dfc&height=210&section=header&text=Krishna%20Kumar%20Jha&fontSize=48&fontColor=ffffff&fontAlignY=36&desc=IT%20Audit%20%7C%20Software%20Development%20%7C%20AI%20%7C%20Cloud&descColor=d8d2ff&descAlignY=58&descSize=17" width="100%" />
 
-</div>
+### IT Executive – Audit & Assurance @ Deloitte India
 
----
+*I work with enterprise technology, explore how systems operate, and build things simply because an idea sounds interesting.*
 
-<div align="center">
-
-### Full-Stack Developer. AI tinkerer. Occasional debugger of other people's "working" code.
-
-*Building things that scale — and sometimes things that shouldn't, just to see what happens.*
+**I love building cool projects, experimenting with new technologies, and occasionally creating things that are completely unnecessary but ridiculously fun.**
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0f0c29?style=for-the-badge&logo=vercel&logoColor=e0d7ff&labelColor=302b63)](https://krishnakrjhaportfolio.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0f0c29?style=for-the-badge&logo=linkedin&logoColor=e0d7ff&labelColor=302b63)](https://www.linkedin.com/in/krishnakrjha)
-[![LeetCode](https://img.shields.io/badge/LeetCode-0f0c29?style=for-the-badge&logo=leetcode&logoColor=e0d7ff&labelColor=302b63)](https://leetcode.com/u/Krishna_jha7/)
-[![Email](https://img.shields.io/badge/Email-0f0c29?style=for-the-badge&logo=gmail&logoColor=e0d7ff&labelColor=302b63)](krishna7kumarjha@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-18152e?style=for-the-badge&logo=vercel&logoColor=white)](https://krishnakrjhaportfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-18152e?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishnakrjha)
+[![LeetCode](https://img.shields.io/badge/LeetCode-18152e?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/Krishna_jha7/)
+[![GitHub](https://img.shields.io/badge/GitHub-18152e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kris0codes)
 
 </div>
 
@@ -27,49 +22,86 @@
 ## About Me
 
 ```python
-krishna = {
-    "location"      : "Bengaluru, India",
-    "education"     : "B.Tech IST — Presidency University (CGPA: 8.54) — almost out the door",
-    "role"          : "IT Audit Analyst Intern @ Deloitte  # yes, I now understand SAP more than I'd like",
-    "focus"         : ["Full-Stack Development", "AI/ML", "Cloud Architecture"],
-    "open_to"       : "SWE & Full-Stack roles  # hire me before someone else does",
-    "collaborating" : True,  # got ideas? let's build something weird
-    "philosophy"    : "Write code that tells a story. Comment it like the next dev is a serial killer."
-}
+class Krishna:
+
+    def __init__(self):
+        self.name = "Krishna Kumar Jha"
+        self.location = "Bengaluru, India"
+        self.education = "B.Tech - Information Science & Technology"
+        self.company = "Deloitte India"
+        self.role = "IT Executive - Audit & Assurance"
+
+        self.professional_interests = [
+            "IT Audit & Technology Risk",
+            "SAP & ERP Systems",
+            "Cloud Computing",
+            "Software Engineering",
+            "AI & Machine Learning"
+        ]
+
+        self.technologies = [
+            "Python", "Java", "JavaScript",
+            "React", "Firebase", "AWS",
+            "SQL", "FastAPI"
+        ]
+
+        self.hobbies = [
+            "Building random side projects",
+            "Experimenting with AI",
+            "Breaking things to understand them",
+            "Turning silly ideas into actual software"
+        ]
+
+    def current_status(self):
+        return "Learning, building, auditing and occasionally debugging."
 ```
+
+Currently working in IT Audit and Assurance at Deloitte India, with exposure to enterprise applications, ERP environments, IT General Controls and technology risk.
+
+Outside work, I enjoy exploring software development, cloud technologies and AI/ML. I don't necessarily need every project to solve a world-changing problem. Sometimes building a ridiculous idea just to see if it works is reason enough.
+
+**My philosophy:** Learn by building. Break things responsibly. Fix what you break. Repeat.
 
 ---
 
-## Tech Stack
+## What I Work With
 
 <div align="center">
 
-**Languages**
+### Programming Languages
 
-![Java](https://img.shields.io/badge/Java-302b63?style=flat-square&logo=openjdk&logoColor=e0d7ff)
-![Python](https://img.shields.io/badge/Python-302b63?style=flat-square&logo=python&logoColor=e0d7ff)
-![JavaScript](https://img.shields.io/badge/JavaScript-302b63?style=flat-square&logo=javascript&logoColor=e0d7ff)
-![SQL](https://img.shields.io/badge/SQL-302b63?style=flat-square&logo=postgresql&logoColor=e0d7ff)
+![Java](https://img.shields.io/badge/Java-302b63?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-302b63?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-302b63?style=for-the-badge&logo=javascript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-302b63?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Frontend**
+### Development
 
-![React](https://img.shields.io/badge/React.js-302b63?style=flat-square&logo=react&logoColor=e0d7ff)
-![HTML5](https://img.shields.io/badge/HTML5-302b63?style=flat-square&logo=html5&logoColor=e0d7ff)
-![CSS3](https://img.shields.io/badge/CSS3-302b63?style=flat-square&logo=css3&logoColor=e0d7ff)
+![React](https://img.shields.io/badge/React-302b63?style=for-the-badge&logo=react&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-302b63?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-302b63?style=for-the-badge&logo=css3&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-302b63?style=for-the-badge&logo=fastapi&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-302b63?style=for-the-badge&logo=firebase&logoColor=white)
 
-**Backend & Cloud**
+### Cloud & Infrastructure
 
-![Firebase](https://img.shields.io/badge/Firebase-302b63?style=flat-square&logo=firebase&logoColor=e0d7ff)
-![FastAPI](https://img.shields.io/badge/FastAPI-302b63?style=flat-square&logo=fastapi&logoColor=e0d7ff)
-![AWS](https://img.shields.io/badge/AWS-302b63?style=flat-square&logo=amazonaws&logoColor=e0d7ff)
-![Linux](https://img.shields.io/badge/Linux-302b63?style=flat-square&logo=linux&logoColor=e0d7ff)
+![AWS](https://img.shields.io/badge/AWS-302b63?style=for-the-badge&logo=amazonaws&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-302b63?style=for-the-badge&logo=linux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-302b63?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-302b63?style=for-the-badge&logo=github&logoColor=white)
 
-**AI / ML**
+### AI & Computer Vision
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-302b63?style=flat-square&logo=tensorflow&logoColor=e0d7ff)
-![PyTorch](https://img.shields.io/badge/PyTorch-302b63?style=flat-square&logo=pytorch&logoColor=e0d7ff)
-![OpenCV](https://img.shields.io/badge/OpenCV-302b63?style=flat-square&logo=opencv&logoColor=e0d7ff)
-![Keras](https://img.shields.io/badge/Keras-302b63?style=flat-square&logo=keras&logoColor=e0d7ff)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-302b63?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-302b63?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-302b63?style=for-the-badge&logo=opencv&logoColor=white)
+
+### Enterprise Technology & IT Audit
+
+![SAP](https://img.shields.io/badge/SAP-302b63?style=for-the-badge&logo=sap&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle_ERP-302b63?style=for-the-badge&logo=oracle&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-302b63?style=for-the-badge&logo=windows&logoColor=white)
+![Red Hat](https://img.shields.io/badge/Red_Hat_Linux-302b63?style=for-the-badge&logo=redhat&logoColor=white)
 
 </div>
 
@@ -77,52 +109,115 @@ krishna = {
 
 ## Featured Projects
 
+A collection of practical applications, experiments and ideas that were too interesting not to build.
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### AgriConnect
-A full-stack crop marketplace connecting farmers directly with retailers at fair market prices.
+### Aaja Bhidle
 
-`React.js` `Firebase` `Google Translate API`
+**Two fighters. One arena. No mercy.**
 
-Role-based auth · Multilingual UI · Real-time listings
+A fully offline 2D local multiplayer stickman fighting game featuring two elemental fighters and a destructible living paper arena.
 
-[![Repo](https://img.shields.io/badge/View_Repo-0f0c29?style=flat-square&logo=github&logoColor=e0d7ff)](https://github.com/Kris0codes/AgriConnect)
+- Fire and water-based combat systems
+- Unique special moves and ultimate attacks
+- Destructible paper with persistent environmental effects
+- Two-player keyboard controls
+
+`JavaScript` `HTML` `CSS` `Game Development`
+
+[View Repository](https://github.com/Kris0codes/Aaja-Bhidle)
 
 </td>
 <td width="50%" valign="top">
 
-### Swayam-Suraksha
-A civic safety platform for citizens to report neighborhood issues and for police to track, manage, and resolve cases.
+### AgriConnect
 
-`Firebase` `React.js` `Map APIs`
+**Connecting farmers directly with buyers.**
 
-District filtering · Real-time tracking · Admin dashboard
+A digital agricultural marketplace designed to help farmers showcase their produce and connect with retailers.
 
-[![Repo](https://img.shields.io/badge/View_Repo-0f0c29?style=flat-square&logo=github&logoColor=e0d7ff)](https://github.com/Kris0codes/Swayam-Surakasha)
+- Farmer and retailer experiences
+- Product listings and shopping workflows
+- Firebase integration
+- Multilingual interface
+
+`JavaScript` `HTML` `CSS` `Firebase`
+
+[View Repository](https://github.com/Kris0codes/AgriConnect-Official)
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
-### Age & Gender Prediction
-Edge-deployed computer vision model for real-time face detection and demographic inference on Raspberry Pi.
+### Subway Gesture Controller
 
-`OpenCV` `TensorFlow` `Raspberry Pi`
+**Why use a keyboard when you have hands?**
 
-Real-time inference · Edge computing · Lightweight model
+A computer vision experiment that lets you control Subway Surfers through hand gestures using a webcam.
+
+- Real-time hand detection
+- Gesture recognition
+- Keyboard input simulation
+- Computer vision-based interaction
+
+`Python` `OpenCV` `PyTorch` `PyAutoGUI`
+
+[View Repository](https://github.com/Kris0codes/SubwayGestureController)
 
 </td>
 <td width="50%" valign="top">
 
-### Rail Info Multilingual Assistant
-A real-time railway query assistant supporting speech and text across multiple Indian languages. Because asking "kya train late hai?" should work in every language.
+### Chatwave
 
-`FastAPI` `React.js` `NLP`
+**Real-time conversations, built from scratch.**
 
-Speech I/O · Multilingual · Scalable architecture
+A real-time chat application supporting multiple users and instant message broadcasting.
+
+- WebSocket-based communication
+- Live bidirectional messaging
+- Multiple user support
+- Responsive user interface
+
+`React.js` `FastAPI` `WebSockets`
+
+[View Repository](https://github.com/Kris0codes/Chatwave)
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### Railway Information Assistant
+
+**Making railway information accessible across languages.**
+
+A multilingual railway information system designed to deliver on-demand updates through text and speech.
+
+- Railway announcements
+- IVRS integration
+- Chatbot and web interface
+- Multilingual communication
+
+`Python` `FastAPI` `React.js` `NLP`
+
+[View Repository](https://github.com/Kris0codes/Capstone-Project)
+
+</td>
+<td width="50%" valign="top">
+
+### More Experiments
+
+I enjoy exploring ideas beyond conventional applications, from computer vision experiments to small utilities and interactive projects.
+
+More experiments, prototypes and unfinished-but-interesting ideas live in my repositories.
+
+[Explore All Repositories](https://github.com/Kris0codes?tab=repositories)
 
 </td>
 </tr>
@@ -130,36 +225,66 @@ Speech I/O · Multilingual · Scalable architecture
 
 ---
 
-## Certifications
+## Professional Interests
 
-| Certification | Issuer |
-|---|---|
-| AWS Cloud Practitioner Essentials | Amazon Web Services |
-| Data Structures & Algorithms (Java) | CodeChef |
-| Frontend Developer — React | HackerRank |
-| Technology Job Simulation | Deloitte Australia |
+My current role at Deloitte India gives me exposure to enterprise technology and how organizations manage technology risks.
+
+Some areas I work with and continue exploring:
+
+- **IT General Controls:** User access management, change management and IT operations.
+- **ERP Auditing:** SAP HANA, SAP ECC, SAP GROW and Oracle ERP environments.
+- **Technology Risk:** Understanding system configurations, access controls and control effectiveness.
+- **Infrastructure:** Windows, Red Hat Linux and database environments.
+- **Cloud:** AWS fundamentals, cloud infrastructure and security concepts.
+
+I enjoy understanding both sides of technology: how systems are built and how they are governed, secured and maintained.
 
 ---
 
-## GitHub Stats
+## Certifications & Learning
+
+| Certification / Program | Issuer |
+|---|---|
+| AWS Certified Cloud Practitioner / Cloud Practitioner Essentials | Amazon Web Services |
+| Technology Job Simulation | Deloitte Australia (Forage) |
+| Generative AI Mastermind | OutSkills |
+| Frontend Developer - React | HackerRank |
+| Data Structures & Algorithms (Java) | CodeChef |
+
+---
+
+## GitHub Activity
 
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=Kris0codes&show_icons=true&theme=midnight-purple&hide_border=true&bg_color=0f0c29&title_color=e0d7ff&icon_color=a89dcc&text_color=c8bfea" height="165" />
+
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kris0codes&layout=compact&theme=midnight-purple&hide_border=true&bg_color=0f0c29&title_color=e0d7ff&text_color=c8bfea" height="165" />
 
 <br/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Kris0codes&theme=midnight-purple&hide_border=true&background=0f0c29&ring=a89dcc&fire=e0d7ff&currStreakLabel=e0d7ff)
+<img src="https://streak-stats.demolab.com?user=Kris0codes&theme=midnight-purple&hide_border=true&background=0f0c29&ring=a89dcc&fire=e0d7ff&currStreakLabel=e0d7ff" />
 
 </div>
 
 ---
 
+## Let's Connect
+
+I'm always interested in interesting ideas, side projects, collaborations and conversations around technology.
+
+Whether it's an enterprise system, a cloud experiment, an AI-powered application or a completely silly weekend project, I'm always up for exploring something new.
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=100&section=footer" width="100%" />
+[![Portfolio](https://img.shields.io/badge/Explore_My_Portfolio-302b63?style=for-the-badge&logo=vercel&logoColor=white)](https://krishnakrjhaportfolio.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-302b63?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishnakrjha)
+[![GitHub](https://img.shields.io/badge/Explore_My_Projects-302b63?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Kris0codes)
 
-*"Code.Break.Claude.Learn.Fix.Deploy"*
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6d5dfc,50:302b63,100:09090f&height=110&section=footer" width="100%" />
+
+*Audit systems by day. Build questionable ideas by night.*
 
 </div>
